@@ -1,0 +1,17 @@
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+
+# Generated artifacts & env files
+bitplanes/
+.env
+.env.*
+*.env
+!.env.example
